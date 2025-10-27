@@ -1,0 +1,480 @@
+/*importing the fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Teko:wght@300..700&display=swap');
+/*
+<-----desktop layout----->
+*/
+body{
+    margin: 0px;
+    background-color: #eef36a;
+}
+/*Nav bar attributes*/
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #4dccbd;
+    color: #ffffff;
+    padding: 16px;
+    box-shadow: 0px 16px #323232;
+}
+.logo{
+    position: absolute;
+    left: 16px;
+    font-family: "Teko", sans-serif;
+    font-size: 3em;
+    color: #ffffff;
+    text-shadow: 5px 3px #323232;
+}
+.tabs{
+    font-family: "Lato", sans-serif;
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+    text-shadow: 2px 1px #323232;
+}
+.search{
+    position: absolute;
+    right: 16px;
+    font-family: "Teko", sans-serif;
+    font-size: 3em;
+    border-style: solid;
+    padding-left: 16px;
+    padding-right: 16px;
+    height: 60px;
+    border-radius: 16px;
+    background-color: #323232;
+}
+/*Main page of movies*/
+main{
+    display: grid;
+    width: 900px;
+    /*using grid areas to place the movie cards*/
+    grid-template-areas: 
+        "movie1 movie1"
+        "movie2 movie3"
+        "movie4 movie4"
+        "movie5 movie5"
+        "movie6 movie6"
+    ;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    margin: auto;
+    column-gap: 75px;
+}
+/*attributes for the description of the movies*/
+#title{
+    margin-top: 16px;
+}
+/*There is alot of different descripton divs so i can place the button equally for each using bottom padding*/
+#description{ /*for lalaland*/
+    margin-top: -16px;
+    font-size: 1.5em;
+}
+#description2{/*for palm springs*/
+    margin-top: -16px;
+    padding-bottom: 60px;
+    font-size: 1.5em;
+}
+#description3{/*for hook*/
+    margin-top: -16px;
+    padding-bottom: 45px;
+    font-size: 1.5em;
+}
+#description4{/*for roger*/
+    margin-top: -16px;
+    padding-bottom: 35px;
+    font-size: 1.5em;
+}
+#description5{/*for hidden*/
+    margin-top: -16px;
+    padding-bottom: 75px;
+    font-size: 1.5em;
+}
+#description6{/*for barbie*/
+    margin-top: -16px;
+    font-size: 1.5em;
+    }
+
+.info{
+    margin-right: 16px;
+}
+.title_card{ /*only for lalaland*/
+    display: flex;
+    align-items: center;
+    margin-left: 16px;
+}
+.title_card2{ /*rest of the movies*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 16px;
+    
+}
+.button1{ /*For lalaland*/
+    border-style: solid;
+    font-family: "Teko", sans-serif;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-right: 16px;
+    font-size: 2em;
+    text-align: center;
+    border-radius: 16px;
+}
+.button2{ /*rest of the movies*/
+    border-style: solid;
+    font-family: "Teko", sans-serif;
+    padding-left: 80px;
+    padding-right: 80px;
+    font-size: 2em;
+    border-radius: 16px;
+}
+/*lala land movie card*/
+.lalaland{
+    grid-area: movie1;
+    border-style:solid;
+    background-color: #ffffff;
+    font-family: "Lato", sans-serif;
+    align-items: center;
+    box-shadow: 8px 8px #323232;
+    width: 900px;
+}
+#lalapic{
+    width: 100%;
+    object-fit: cover;
+    object-position: top center;
+    max-height: 350px;
+}
+/*palm springs movie card*/
+.palm{
+    grid-area: movie2;
+    border-style:solid;
+    background-color: #ffffff;
+    font-family: "Lato", sans-serif;
+    align-items: center;
+    box-shadow: 8px 8px #323232;
+    margin-top: 16px;
+    width: 410px;
+}
+#palmpic{
+    width: 100%;
+    object-fit: cover;
+    object-position: bottom center;
+    max-height: 350px;
+}
+/*barbie movie card*/
+.barbie{
+    grid-area: movie3;
+    border-style:solid;
+    background-color: #ffffff;
+    font-family: "Lato", sans-serif;
+    align-items: center;
+    box-shadow: 8px 8px #323232;
+    margin-top: 16px;
+    width: 410px;
+    height: 750px;
+}
+#barbiepic{
+    width: 100%;
+    object-fit: cover;
+    object-position: bottom;
+    max-height: 350px;
+}
+/*Hook movie card*/
+.hook{
+    display: flex;
+    flex-direction: row;
+    grid-area: movie4;
+    border-style:solid;
+    background-color: #ffffff;
+    font-family: "Lato", sans-serif;
+    box-shadow: 8px 8px #323232;
+    margin-top: 16px;
+    width: 900px;
+}
+#hookpic{
+    object-fit: cover;
+    width: 1800px;
+    max-height: 400px;
+}
+/*hidden figures movie card*/
+.hidden{
+    display: flex;
+    flex-direction: row;
+    grid-area: movie5;
+    border-style:solid;
+    background-color: #ffffff;
+    font-family: "Lato", sans-serif;
+    box-shadow: 8px 8px #323232;
+    margin-top: 16px;
+    width: 900px;
+}
+#hiddenpic{
+    object-fit: cover;
+    width: 1800px;
+    max-height: 400px;
+    object-position: top;
+}
+/*Who framed roger rabbit movie card*/
+.roger{
+    display: flex;
+    flex-direction: row;
+    grid-area: movie6;
+    border-style:solid;
+    background-color: #ffffff;
+    font-family: "Lato", sans-serif;
+    box-shadow: 8px 8px #323232;
+    margin-top: 16px;
+    width: 900px;
+}
+#rogerpic{
+    object-fit: cover;
+    width: 1640px;
+    max-height: 400px;
+    object-position: top;
+}
+
+/*<-----Tablet display----->*/
+@media screen and (min-width: 720px) and (max-width: 1024px) {
+    .tabs{
+        gap: 32px;
+    }
+    .main{
+    display: grid;
+    /*uChnaging the grid area to fit for tablet format*/
+    grid-template-areas: 
+        "movie 1 movie 1"
+        "movie 2 movie 2"
+        "movie 3 movie 3"
+    ;
+        padding-top: 32px;
+        padding-bottom: 32px;
+    }
+    #description{/*for lalaland*/
+        padding-bottom: 30px;
+    }
+    #description2{/*for palm springs*/
+        padding-bottom: 75px;
+    }
+    #description3{/*for hook*/
+        padding-bottom: 23px;
+    }
+    #description4{/*for roger*/
+        padding-bottom: 4px;
+    }
+    #description5{/*for hidden*/
+        padding-bottom: 43px;
+    }
+    #description6{/*for barbie*/
+        padding-bottom: 20px;
+    }
+    .title_card{/*only for lalaland*/
+        flex-direction: column;
+    }
+    .title_card2{/*rest of the movies*/
+        flex-direction: column;
+    }
+    .button1{/*only for lalaland*/
+        padding-left: 80px;
+        padding-right: 80px;
+    }   
+    /*lala land movie card*/
+    .lalaland{
+        grid-area: movie 1;
+        margin-top: 16px;
+        width: 410px;
+        height: 750px;
+    }
+    /*palm springs movie card*/
+    .palm{
+        grid-area: movie 1;
+    }
+    /*barbie movie card*/
+    .barbie{
+        grid-area: movie 2;
+    }
+    /*hook movie card*/
+    .hook{
+        grid-area: movie 2;
+        flex-direction: column;
+        margin-top: 16px;
+        width: 410px;
+        height: 750px;
+    }
+    #hookpic{
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+        max-height: 350px;
+    }
+    /*hidden figures movie card*/
+    .hidden{
+        grid-area: movie 3;
+        flex-direction: column;
+        margin-top: 16px;
+        width: 410px;
+        height: 770px;
+    }
+    #hiddenpic{
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+        max-height: 350px;
+    }
+    /*who framed roger rabbit movie card*/
+    .roger{
+        grid-area: movie 3;
+        flex-direction: column;
+        margin-top: 16px;
+        width: 410px;
+        height: 770px;
+    }
+    #rogerpic{
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+        max-height: 350px;
+    }
+}
+
+/*<-----Phone display----->*/
+@media screen and (min-width: 360px) and (max-width: 720px) {
+    /*Nav bar attributes*/
+    nav{
+        height: 40px;
+        width: auto;
+    }
+    .logo{
+        font-size: 2em;
+        text-shadow: 3px 3px #323232;
+    }
+    .tabs{
+        display: none;/*to remove the tabs*/
+    } 
+    .search{
+        position: absolute;
+        right: 16px;
+    }
+    /*Main page of movies*/
+    main{
+        display: grid;
+        width: 720px;
+        /*using grid areas to place the movie cards*/
+        grid-template-areas: 
+            "movie1"
+            "movie2"
+            "movie3"
+            "movie4"
+            "movie5"
+            "movie6"
+        ;
+        padding-top: 16px;
+        padding-bottom: 48px;
+        margin: auto;
+        column-gap: 75px;
+    }
+    .title_card{/*only for lalaland*/
+        flex-direction: column;
+        padding-bottom: 16px;
+    }
+    .title_card2{/*rest of the movies*/
+        flex-direction: column;
+        padding-bottom: 16px;
+    }
+    .button1{/*only for lalaland*/
+        padding-left: 80px;
+        padding-right: 80px;
+    }
+    .button2{ /*rest of the movies*/
+        padding-left: 80px;
+        padding-right: 80px;
+        margin-right: 16px;
+        font-size: 2em;
+    }
+    /*lala land movie card*/
+    .lalaland{
+        grid-area: movie1;
+        margin-top: 16px;
+        width: 713px;
+        height:fit-content;
+        box-shadow: 0px 0px #323232;
+    }
+    #lalapic{
+        width: 100%;
+        object-fit: cover;
+        object-position: top center;
+        max-height: 720px;
+    }
+    /*palm springs movie card*/
+    .palm{
+        grid-area: movie2;
+        margin-top: 16px;
+        width: 713px;
+        height: fit-content;
+        box-shadow: 0px 0px #323232;
+    }
+    #palmpic{
+        width: 100%;
+        object-fit: cover;
+        object-position: bottom center;
+        max-height: 720px;
+    }
+    /*barbie movie card*/
+    .barbie{
+        grid-area: movie3;
+        margin-top: 16px;
+        width: 713px;
+        height: fit-content;
+        box-shadow: 0px 0px #323232;
+    }
+    #barbiepic{
+        width: 720x;
+        height: fit-content;
+        box-shadow: 0px 0px #323232;
+        max-height: 720px;
+    }
+    /*Hook movie card*/
+    .hook{
+        grid-area: movie 4;
+        flex-direction: column;
+        margin-top: 16px;
+        width: 713px;
+        height: fit-content;
+        box-shadow: 0px 0px #323232;
+    }
+    #hookpic{
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+        max-height: 720px;
+    }
+    /*hidden figures movie card*/
+    .hidden{
+        grid-area: movie 5;
+        flex-direction: column;
+        margin-top: 16px;
+        width: 713px;
+        height: fit-content;
+        box-shadow: 0px 0px #323232;
+    }
+    #hiddenpic{
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+        max-height: 720px;
+    }
+    /*who framed roger rabbit movie card*/
+    .roger{
+        grid-area: movie 6;
+        flex-direction: column;
+        margin-top: 16px;
+        width: 713px;
+        height: fit-content;
+        box-shadow: 0px 0px #323232;
+    }
+    #rogerpic{
+        width: 100%;
+        object-fit: cover;
+        object-position: top;
+        max-height: 720px;    
+}
+}
